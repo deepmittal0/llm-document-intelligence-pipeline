@@ -1,5 +1,7 @@
 # LLM Document Intelligence Pipeline
 
+![Which field needs a second look? Route low-confidence extracted fields to a reviewer before accepting the values. field: amount   ·   value: 800   ·   decision: review](assets/project-illustration.jpg)
+
 **Portfolio project #40**  
 **Target roles:** AI  
 **Suggested stack:** Python, OCR/LLM APIs
