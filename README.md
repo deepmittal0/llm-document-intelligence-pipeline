@@ -1,13 +1,19 @@
-# LLM Document Intelligence Pipeline
+# Document Intelligence — Review Routing
 
-![Which field needs a second look? Route low-confidence extracted fields to a reviewer before accepting the values. field: amount   ·   value: 800   ·   decision: review](assets/project-illustration.jpg)
+![Project illustration](assets/project-illustration.jpg)
 
-**Portfolio project #40**  
-**Target roles:** AI  
-**Suggested stack:** Python, OCR/LLM APIs
+## Problem and solution
+Routes structured extracted fields to manual review based on confidence and missing values.
 
-## Status
-Starter scaffold. Define requirements, implement the core workflow, add tests, document setup and limitations, and include only results you have actually measured.
+## Quick start
+Python 3.11+; standard library only.
 
-## Data and security
-Use synthetic or authorized data only. Keep API keys in environment variables and do not commit credentials or personal/confidential data.
+```bash
+python review_routing.py
+python -m unittest discover -s tests
+```
+
+## Limitations
+Consumes pre-extracted data; does not perform OCR, PDF extraction or LLM inference.
+
+All bundled examples are synthetic.
